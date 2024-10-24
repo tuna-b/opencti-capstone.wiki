@@ -1,4 +1,4 @@
-# Meeting 1 Notes - OpenCTI by Filigran
+# Client Meeting 1 Notes - OpenCTI by Filigran
 
 Client: Professor Miguel Garzon
 
