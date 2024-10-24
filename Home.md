@@ -1,1 +1,11 @@
 Welcome to the opencti-capstone wiki!
+
+# Start here:
+[Introduction](https://github.com/tuna-b/opencti-capstone/wiki/Introduction)
+
+# Client Meetings
+* [Meeting 1](https://github.com/tuna-b/opencti-capstone/wiki/Client-Meeting-1-Notes)
+
+# Developer Meetings
+* [Meeting 1](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-1)
+* [Meeting 2](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-2)
