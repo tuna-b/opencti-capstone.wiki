@@ -8,4 +8,4 @@ The goal of this fork is to analyze OpenCTI, uncovering the purpose of the appli
 ***
 
 ## Meeting Note Links
-* Meeting 1 notes: "insert link here"
+* [Meeting 1 Notes](https://github.com/tuna-b/opencti-capstone/wiki/Meeting-1-Notes)
