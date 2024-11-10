@@ -9,3 +9,4 @@ Welcome to the opencti-capstone wiki!
 # Developer Meetings
 * [Meeting 1](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-1)
 * [Meeting 2](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-2)
+* [Meeting 3](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-3)
