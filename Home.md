@@ -5,7 +5,7 @@ Welcome to the opencti-capstone wiki!
 
 # Client Meetings
 * [Meeting 1](https://github.com/tuna-b/opencti-capstone/wiki/Client-Meeting-1-Notes)
-* [Meeting 2]
+* [Meeting 2](https://github.com/tuna-b/opencti-capstone/wiki/Client-Meeting-2-Notes)
 
 # Developer Meetings
 * [Meeting 1](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-1)
