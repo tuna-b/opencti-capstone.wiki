@@ -13,6 +13,7 @@ Welcome to the opencti-capstone wiki!
 * [Meeting 2](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-2)
 * [Meeting 3](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-3)
 * [Meeting 4]
+* [Pair Programming Session]
 * [Meeting 5]
 
 # Pull Requests
