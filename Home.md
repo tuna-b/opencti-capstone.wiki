@@ -5,8 +5,14 @@ Welcome to the opencti-capstone wiki!
 
 # Client Meetings
 * [Meeting 1](https://github.com/tuna-b/opencti-capstone/wiki/Client-Meeting-1-Notes)
+* [Meeting 2]
 
 # Developer Meetings
 * [Meeting 1](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-1)
 * [Meeting 2](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-2)
 * [Meeting 3](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-3)
+* [Meeting 4]
+* [Meeting 5]
+
+# Pull Requests
+* [Issue/8691](https://github.com/OpenCTI-Platform/opencti/pull/9194)
