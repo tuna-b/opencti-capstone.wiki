@@ -14,7 +14,7 @@ Welcome to the opencti-capstone wiki!
 * [Meeting 3](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-3)
 * [Meeting 4](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-4)
 * [Pair Programming Session](https://github.com/tuna-b/opencti-capstone/wiki/Pair-Programming-Session-1)
-* [Meeting 5]
+* [Meeting 6](https://github.com/tuna-b/opencti-capstone/wiki/Developer-Meeting-6)
 
 # Pull Requests
 * [Issue/8691](https://github.com/OpenCTI-Platform/opencti/pull/9194)
