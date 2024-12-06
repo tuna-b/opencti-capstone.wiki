@@ -1,5 +1,5 @@
 # Goals
-*Work on Issue #8691 "Duplicate Filter"
+* Work on Issue #8691 "Duplicate Filter"
 
 # Content
 * Talked about the validation using ESLint
